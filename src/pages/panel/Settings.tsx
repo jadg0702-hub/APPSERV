@@ -6,8 +6,8 @@ import { resetDemo } from '../../lib/demoApi';
 import { waLink } from '../../lib/whatsapp';
 import { BusinessForm } from './BusinessForm';
 
-// Número de WhatsApp de Cerquita para vender planes (cambialo por el tuyo).
-const CERQUITA_WHATSAPP = '50370000000';
+// Número de WhatsApp de Cerquita para vender planes.
+const CERQUITA_WHATSAPP = '50376320331';
 
 export function Settings({ biz, user, onChange }: { biz: BusinessFull; user: SessionUser; onChange: () => void }) {
   return (
