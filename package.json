@@ -1,0 +1,38 @@
+{
+  "name": "cerquita",
+  "version": "1.0.0",
+  "description": "Cerquita: citas de servicios cerca de vos",
+  "scripts": {
+    "dev": "vite",
+    "build": "tsc --noEmit && vite build",
+    "preview": "vite preview",
+    "typecheck": "tsc --noEmit",
+    "test": "node --test tests/*.test.ts"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/jadg0702-hub/appserv.git"
+  },
+  "bugs": {
+    "url": "https://github.com/jadg0702-hub/appserv/issues"
+  },
+  "homepage": "https://github.com/jadg0702-hub/appserv#readme",
+  "dependencies": {
+    "@supabase/supabase-js": "^2.120.1",
+    "leaflet": "^1.9.4",
+    "react": "^18.3.1",
+    "react-dom": "^18.3.1",
+    "react-router-dom": "^6.30.6"
+  },
+  "devDependencies": {
+    "@types/leaflet": "^1.9.23",
+    "@types/react": "^18.3.33",
+    "@types/react-dom": "^18.3.7",
+    "@vitejs/plugin-react": "^4.7.0",
+    "typescript": "^5.9.3",
+    "vite": "^5.4.21",
+    "vite-plugin-pwa": "^2.0.0"
+  },
+  "private": true,
+  "type": "module"
+}
